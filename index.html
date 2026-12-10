@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/icon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <title>ehab flix Pro | حاسبة الكابلات</title>
 <style>
     * {
@@ -1797,6 +1801,11 @@ function loadSession() {
     if (session.priceMetal) setPriceMetal(session.priceMetal);
     if (session.capacityQuality) setCapacityQuality(session.capacityQuality);
     if (session.capacityMetal) setCapacityMetal(session.capacityMetal);
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }
 </script>
 </body>
